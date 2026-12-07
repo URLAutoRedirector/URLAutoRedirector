@@ -14,7 +14,7 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "archiver": "^7.0.1",
+    "archiver": "^8.0.0",
     "jsdom": "^29.1.1",
     "yaml": "^2.8.1"
   }
